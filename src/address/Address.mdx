@@ -1,0 +1,21 @@
+import { Canvas, Meta, Controls, Story } from '@storybook/addon-docs/blocks';
+import * as AddressStories from './Address.stories';
+
+<Meta
+	of={AddressStories}
+	title='CNO Core/Address'
+/>
+
+# Address
+
+The address block is used to wrap addresses in the semantic `<address>` element for improved accessibility, as well as giving users the option to set it as a link to Google Maps.
+
+## Props / Block Attributes
+
+<Controls />
+
+## Stories
+
+### Default
+
+<Canvas of={AddressStories.Default} />
